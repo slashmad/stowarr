@@ -1,4 +1,4 @@
-FROM python:3.15.2-slim-trixie
+FROM python:3.15.3-slim-trixie
 ARG STOWARR_COMMIT=unknown
 LABEL org.opencontainers.image.revision="${STOWARR_COMMIT}"
 ENV STOWARR_COMMIT="${STOWARR_COMMIT}"
